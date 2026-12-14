@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human in Command</title>
+<meta name="claude:search" content="Website for Human in Command, a service that sets up Claude as an admin assistant for small businesses, starting with home beauty salons. Visitors read how it works, see an example weekly website check, and register interest through a short form. Clean white page with deep blue and red accents, a serif headline and a mock weekly summary from the assistant.">
+<meta name="description" content="Human in Command sets up Claude, an AI assistant, to handle a small business's admin: bookkeeping, enquiries, client records and website upkeep. You stay in charge. Now in testing with home salons.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--soft:light-dark(#4a5160,#a9b0bd);--blue:light-dark(#0b4f8a,#6fb0ec);--red:light-dark(#c1121f,#ff6b6b);--band:light-dark(#0b4f8a,#0a2440);--paper:light-dark(#f4f6f9,#171b22);--line:light-dark(#dde2ea,#2a303b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0 0 .5em}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:13px 22px;border-radius:6px;font-weight:600;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+section{padding:72px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.logo{font-weight:600;font-size:20px;text-decoration:none;color:var(--ink)}.logo b{color:var(--red)}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--ink)}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top">Human <b>in</b> Command</a>
+  <nav><a href="#how">How it works</a><a href="#care">Website care</a><a href="#salons">Home salons</a><a href="#about">About</a><a href="#register">Register interest</a></nav>
+</div></header>
+
+<style>
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,54px);line-height:1.05}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--soft)}
+.tag{display:inline-block;font-size:14px;color:var(--blue);border:1px solid var(--blue);border-radius:99px;padding:3px 12px;margin-bottom:18px}
+.week{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 18px 40px -24px rgb(11 79 138 / .45)}
+.week h3{font-size:17px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.week h3 span{font-weight:400;color:var(--soft);font-size:14px}
+.week ul{list-style:none;margin:0;padding:0}
+.week li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:13px;display:grid;place-items:center;margin-top:1px}
+.st{font-size:13px;white-space:nowrap;padding:2px 9px;border-radius:99px;background:light-dark(#fde7e9,#3a1a1d);color:var(--red)}.st.ok{background:light-dark(#e3eefa,#13283f);color:var(--blue)}
+.note{font-size:13px;color:var(--soft);margin:12px 0 0}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="tag">Now in testing with home salons</span>
+    <h1>You're the bottleneck. And you already know it.</h1>
+    <p class="lead">Human in Command sets up Claude, an AI assistant, to do your business admin: the bookkeeping, the enquiries, the client records and the website. Claude does the work. You check it and decide.</p>
+    <a class="btn" href="#register">Register your interest</a>
+  </div>
+  <div class="week" aria-label="Example of a weekly summary from Claude">
+    <h3>This week, Claude prepared <span>for your OK</span></h3>
+    <ul>
+      <li><span class="dot">1</span><span>Bank transactions sorted into income and expenses, two queries flagged</span><span class="st ok">Ready</span></li>
+      <li><span class="dot">2</span><span>Replies drafted to three booking enquiries, in your own words</span><span class="st">Your OK</span></li>
+      <li><span class="dot">3</span><span>Client visit records matched against the week's takings</span><span class="st ok">Ready</span></li>
+      <li><span class="dot">4</span><span>New price list updated on your website</span><span class="st">Your OK</span></li>
+      <li><span class="dot">5</span><span>Quarter's figures set out, ready for your GST return</span><span class="st ok">Ready</span></li>
+    </ul>
+    <p class="note">An example of the kind of weekly summary you'd see.</p>
+  </div>
+</div></section>
+
+<style>
+.rule{background:var(--band);color:#fff;padding:40px 0}
+.rule p{font-size:clamp(22px,3vw,30px);line-height:1.3;margin:0;max-width:none}.rule b{color:light-dark(#ffd0d4,#ff9a9a);font-weight:600}
+</style>
+<div class="rule"><div class="wrap"><p>The rule behind everything we set up: <b>AI does the work. You stay in command.</b> Nothing is sent, paid or published until you say so.</p></div></div>
+
+<style>
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:32px}
+.jobs div{border-top:3px solid var(--blue);padding-top:16px}
+.jobs p{font-size:16px;color:var(--soft);margin:0}
+</style>
+<section id="what"><div class="wrap">
+  <h2>The admin you put off, handled</h2>
+  <p>Most small business owners didn't start out to do paperwork. Claude takes on the jobs that eat your evenings, using tools you already have.</p>
+  <div class="jobs">
+    <div><h3>Bookkeeping</h3><p>Claude reads your bank statements, sorts every entry and keeps your books up to date. You check the summary. Your registered agent or you lodge the return.</p></div>
+    <div><h3>Enquiries</h3><p>Replies to emails and booking questions drafted in your own voice, ready for you to send.</p></div>
+    <div><h3>Client records</h3><p>Visits, treatments and payments kept in one simple record that matches your takings.</p></div>
+    <div><h3>Your website</h3><p>Prices, services and opening hours kept current, and a weekly check that Google can find you. See below.</p></div>
+    <div><h3>Social posts</h3><p>Posts drafted from what's happening in your business, for you to approve.</p></div>
+  </div>
+</div></section>
+
+<style>
+.care{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.report{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--paper)}
+.report h3{font-size:17px}
+.report dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:15px;line-height:1.45}
+.report dt{font-weight:600;color:var(--blue)}.report dd{margin:0}
+.report dt.fix{color:var(--red)}
+.care ul{padding-left:1.2em;margin:0}.care li{margin-bottom:8px}
+@media(max-width:860px){.care{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="care"><div class="wrap care">
+  <div>
+    <h2>Your website, looked after every week</h2>
+    <p>Most small business websites are built once and then quietly go out of date. Prices change, pages break, and Google stops showing them. Nobody notices until the enquiries dry up.</p>
+    <p>With Human in Command, Claude checks your site every week and reports back in plain English:</p>
+    <ul>
+      <li>Which Google searches find you, and how many people click through</li>
+      <li>Any pages Google can't see, and any links that are broken</li>
+      <li>Prices or details that no longer match what you charge</li>
+      <li>Who has asked about your business through the site</li>
+    </ul>
+    <p>You confirm what's true, Claude makes the fixes and checks them live. You never need to learn how the website works.</p>
+  </div>
+  <div class="report" aria-label="Example weekly website report">
+    <h3>Weekly website check</h3>
+    <dl>
+      <dt>Found</dt><dd>Your site came up in Google searches for your suburb and main services. A handful of people clicked through.</dd>
+      <dt>Working</dt><dd>All pages are showing in Google. The booking link works.</dd>
+      <dt class="fix">To fix</dt><dd>The services page still shows last year's facial price. Shall I update it?</dd>
+      <dt>New</dt><dd>Two people asked about gift vouchers through the site.</dd>
+    </dl>
+    <p class="note">An example of the kind of report you'd get.</p>
+  </div>
+</div></section>
+
+<style>
+#how{background:var(--paper)}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;counter-reset:s}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:24px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-weight:600;margin-bottom:14px}
+.steps p{font-size:16px;color:var(--soft);margin:0}
+.noapp{margin-top:32px;font-size:18px}
+</style>
+<section id="how"><div class="wrap">
+  <h2>How the Business Blueprint works</h2>
+  <p>Every business gets a Blueprint: a plain written description of how it runs. It's what turns Claude from a clever chatbot into an assistant that knows your business.</p>
+  <ol class="steps">
+    <li><h3>Map your business</h3><p>We write your Blueprint together: your services, prices, suppliers, how you like to talk to clients, and the jobs you want off your plate.</p></li>
+    <li><h3>Set Claude up</h3><p>Claude gets your Blueprint and connects to what you already use: email, a spreadsheet, your bank statements, Xero if you have it.</p></li>
+    <li><h3>Run it your way</h3><p>Claude drafts and prepares. You check and decide. A short monthly review keeps it sharp as your business changes.</p></li>
+  </ol>
+  <p class="noapp"><b>No new software to learn.</b> Nothing for us to host and nothing to break. We keep what already works for you and only suggest something new if it saves you money.</p>
+</div></section>
+
+<style>
+.salon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.facts{border-left:4px solid var(--red);padding-left:24px}
+.facts p{margin:0 0 14px}
+@media(max-width:860px){.salon{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="salons"><div class="wrap salon">
+  <div>
+    <h2>First up: the Home Salon Blueprint</h2>
+    <p>We're starting with home beauty salons because we know them from the inside. The Blueprint is being built and tested in a working home salon on the Sunshine Coast, with real clients, real books and real bookings.</p>
+    <p>Home salon owners are often their own receptionist, bookkeeper and marketer, after a full day with clients. That's exactly the load Claude can take.</p>
+  </div>
+  <div class="facts">
+    <p><b>Testing now:</b> bookkeeping straight from bank statements, client visit records, and enquiry replies.</p>
+    <p><b>Early 2027:</b> results from the test salon published here, including the hours saved each week.</p>
+    <p><b>After that:</b> a small group of home salons invited to join. Other kinds of small business follow.</p>
+  </div>
+</div></section>
+
+<style>
+#about{background:var(--paper)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.me{width:100%;height:auto;border-radius:12px;display:block;margin-bottom:22px;box-shadow:0 18px 40px -24px rgb(11 79 138 / .45)}
+.about blockquote{margin:0;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--blue)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap about">
+  <div><img class="me" src="roger.webp" width="640" height="426" alt="Roger Robinson at his desk on the Sunshine Coast" loading="lazy"><blockquote>"I spent thirty years running businesses. I know how much of it is admin nobody enjoys."</blockquote></div>
+  <div>
+    <h2>About Roger Robinson</h2>
+    <p>From 1979 to 2009 I ran travel agencies in the UK and Australia at the same time. I hold a diploma in accounting and have run several businesses since.</p>
+    <p>Like most owners, I always found the bookkeeping the job that slipped. Working with Claude changed that: sorting a year of household figures used to take me at least a week. Now Claude does the entries and I check the results, and I stay in charge of every decision.</p>
+    <p>Human in Command is how I'm bringing that to other small businesses, starting with home salons.</p>
+  </div>
+</div></section>
+
+<style>
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px;max-width:760px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,select,textarea{font:16px/1.4 inherit;font-family:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+.full{grid-column:1/-1}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}.check input{width:auto;margin-top:5px}
+.small{font-size:14px;color:var(--soft)}
+#done{display:none;font-size:18px;margin-top:24px;padding:18px;border-left:4px solid var(--blue);background:var(--paper)}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="register"><div class="wrap">
+  <h2>Register your interest</h2>
+  <p>Leave your details and we'll be in touch when the Home Salon Blueprint opens, or when there's a Blueprint for your kind of business. No cost, no obligation.</p>
+  <form id="f" novalidate>
+    <label>Your name<input id="name" name="name" autocomplete="name" required></label>
+    <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Your business<select id="type" name="type"><option>Home beauty salon</option><option>Hair or nail salon</option><option>Other health or wellness business</option><option>Another small business</option></select></label>
+    <label>Business name (optional)<input id="biz" name="biz" autocomplete="organization"></label>
+    <label class="full">What admin job would you most like off your plate?<textarea id="job" name="job" rows="3"></textarea></label>
+    <label class="full check"><input id="ok" type="checkbox" required> I'm happy to be contacted about Human in Command. My details won't be shared or sold.</label>
+    <div class="full"><button class="btn" type="submit">Register interest</button></div>
+  </form>
+  <p id="done" role="status"></p>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--soft)}
+footer p{max-width:none;margin:0 0 6px}
+</style>
+<footer><div class="wrap">
+  <p><b>Human in Command</b> · Roger Robinson · Sunshine Coast, Queensland</p>
+  <p>Built around Claude. Claude is a product of Anthropic. Human in Command is independent and is not affiliated with or endorsed by Anthropic.</p>
+</div></footer>
+
+<script>
+{
+  const f=document.getElementById('f'),done=document.getElementById('done'),v=id=>document.getElementById(id).value.trim();
+  const URL='https://docs.google.com/forms/d/e/1FAIpQLScw5CIunOMdOpBZRqbeR8JfRjVpevW6tNgb3hK_C3sqCIt1iQ/formResponse';
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const name=v('name'),email=v('email');
+    done.style.display='block';
+    if(!name||!/^\S+@\S+\.\S+$/.test(email)||!document.getElementById('ok').checked){done.textContent='Please add your name, a valid email and tick the box.';return}
+    const d=new URLSearchParams({'entry.782462807':name,'entry.1715914088':email,'entry.948965082':v('type'),'entry.1813562451':v('biz'),'entry.1062517752':v('job')});
+    const btn=f.querySelector('button');btn.disabled=true;
+    try{await fetch(URL,{method:'POST',mode:'no-cors',body:d});f.reset();done.textContent='Thanks, '+name+'. You\u2019re on the list, and we\u2019ll be in touch.'}
+    catch(err){done.textContent='Sorry, that didn\u2019t go through. Please try again in a moment.'}
+    btn.disabled=false;
+  });
+}
+</script>
+</body>
+</html>
